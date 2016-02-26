@@ -47,4 +47,3 @@ Note that
 # Under development
 
 The package is in beta.
-~                         
