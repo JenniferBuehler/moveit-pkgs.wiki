@@ -41,11 +41,12 @@ The parameters of this ROS node can be set in:
 * *use_planning_scene_diff* usually should be true as this works better, but you may
     also try to use *false* instead.
 
-*Note*
-
+*Note*  
 The collision object generator *only* queries the object
 information in cases in which the geometry has to be re-aquired because the
 MoveIt! node lost information about the object (e.g. the MoveIt! node is restarted).
+This is necessary when only the *first* Object.msg message contains the geometry,
+and follow-up messages only contain the current pose of the object.
 This is why it is labeled "[Fallback]" an the graphic above.
 Otherwise, the collision object generator is independent of the object
 information.
