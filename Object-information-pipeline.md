@@ -3,7 +3,7 @@ There is a dataflow of object information between those nodes, which is explaine
 in the following.
 Particular notion is given to ROS parameters required to connect the data flow.
 
-[[https://github.com/JenniferBuehler/gazebo-pkgs/wiki/images/ObjectPipeline.png|Gazebo]]
+[[https://github.com/JenniferBuehler/moveit-pkgs/wiki/images/ObjectPipeline.png|ObjectPipeline]]
 
 **Node 1. Object information service**
 
@@ -110,13 +110,13 @@ as "recognized", and *only* for the duration as they have been set to be "recogn
 This more closely mimmicks the behaviour of a real object recognition system.
 
 [gazebo_state_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_state_plugins 
-[object_moveit]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/object_moveit
-[Object.msg]: https://github.com/JenniferBuehler/gazebo-pkgs/blob/master/object_msgs/msg/Object.msg
-[ObjectInfo.srv]: https://github.com/JenniferBuehler/gazebo-pkgs/blob/master/object_msgs/srv/ObjectInvo.srv
+[object_moveit]: https://github.com/JenniferBuehler/moveit-pkgs/tree/master/object_moveit
+[Object.msg]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/object_msgs/msg/Object.msg
+[ObjectInfo.srv]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/object_msgs/srv/ObjectInvo.srv
 [RecognizedObject.msg]: http://docs.ros.org/jade/api/object_recognition_msgs/html/msg/RecognizedObject.html
 [object_recognition_msgs]: http://wiki.ros.org/object_recognition_msgs
 [CollisionObject.msg]: http://docs.ros.org/jade/api/moveit_msgs/html/msg/CollisionObject.html
-[object_msgs]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/object_msgs
+[object_msgs]: https://github.com/JenniferBuehler/general-message-pkgs/tree/master/object_msgs
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
 [gazebo_object_info_wiki]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Object-information-and-recognition
 [general-message-pkgs]: https://github.com/JenniferBuehler/general-message-pkgs
