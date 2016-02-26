@@ -112,24 +112,25 @@ This more closely mimmicks the behaviour of a real object recognition system.
 
 
 
-## Tutorial: test the object pipeline with the Jaco arm in Gazebo
+## Tutorial: test the pipeline with the Jaco arm in Gazebo
 
 This tutorial demonstrates how the object information pipeline can be tested.
 As an example, the Jaco arm is used, which can be found in the repository
-[jaco-arm-pkgs][jaco-arm-pkgs] which you will need to install / add to your catkin workspace.
+[jaco-arm-pkgs][jaco-arm-pkgs] which you will need to install /  add to your catkin workspace.
 The tutorial will also require you to have the packages of repository [gazebo-pkgs][gazebo-pkgs].
 
 * The object information service used in this tutorial is the "Gazebo object information" service
-described on [this wiki page][gazebo_object_info_wiki]. 
-* The object recognition is the "fake object recognition" also described on [this wiki page][gazebo_object_info_wiki]. 
+described on [this gazebo-pkgs wiki page][gazebo_object_info_wiki]. 
+* The object recognition is the "fake object recognition" also described on [the same gazebo-pkgs wiki page][gazebo_object_info_wiki]. 
 
 
 **Step 1. Load required parameters for object information service and fake object recognition**
 
-``roslaunch gazebo_test_tools gazebo_fake_object_recognition.launch``
+First, you need to set the required ROS parameters for loading the Gazebo "World plugin" (see also
+[this gazebo-pkgs wiki page][gazebo_world_plugins]). This will be needed as soon as Gazebo is launched.
+At the same time, this launch file loads up the MoveIt! collision object generator:
 
-This sets the required ROS parameters for loading the Gazebo "World plugin" (see also
-[this wiki page][gazebo_world_plugins]), which will be needed as soon as Gazebo is launched.
+``roslaunch object_moveit gazebo_object_recognition.launch``
 
 
 **Step 2. Start up Gazebo, MoveIt! and RVIz**
@@ -190,8 +191,7 @@ If it is visible, make sure the following ROS parameter is set to false:
 gazebo_state_plugins/publish_world_objects: false
 ```
 
-This ROS parameter is set with the following yaml file, which you loaded with the
-launch file in Step 1:
+This ROS parameter is set with the following yaml file, which was loaded by the launch file in Step 1:
 
 ``rosed gazebo_state_plugins GazeboObjectInfo.yaml``
 
@@ -205,13 +205,12 @@ After you set the parameter to false, start the tutorial from the beginning agai
 Now you can "recognize" the cube so that it gets forwarded as collision object
 to MoveIt!. Because our example set-up does not have sensors
 and real object recognition running, we are going to do this manually, using
-a "fake" object recognition (described on [this gazebo-pkgs wiki page][gazebo_object_info_wiki]). 
+the "fake" object recognition in the gazebo-pkgs repository. 
 The "fake object recognisier" is a node which continuously "recognises" the 
 specified objects in the scene (in this case, it queries Gazebo to do this).
 It then publishes its current details to Moveit!.
 
 You can start the fake object recognition for "cube1" with the following command.
-You may use the same terminal you used to spawn the cube:
 
 ``rosrun gazebo_test_tools fake_object_recognizer_cmd cube1 1``
 
