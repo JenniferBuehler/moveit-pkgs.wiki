@@ -1,0 +1,53 @@
+
+### Dependencies
+
+* [shape_tools][shape_tools]
+* [moveit_core][moveit_core]
+* [eigen_conversions][eigen_conversions]
+* [roslint][roslint] (only while the packages are still in beta)
+* [object_msgs][object_msgs] from repository [general-message-pkgs][general-message-pkgs]
+* This repository itself: [moveit-pkgs][moveit-pkgs]
+
+**Installation**
+
+Install the dependencies:
+
+```
+sudo apt-get install \
+    ros-<distro>-moveit-core \
+    ros-<distro>-eigen-conversions \
+    ros-<distro>-roslint
+```
+
+Follow instructions on [general-message-pkgs][general-message-pkgs-install] to install
+the message package dependencies.
+
+Then, add the git repository to your catkin workspace:
+
+```
+cd <your-catkin-ws>/src
+git clone https://github.com/JenniferBuehler/moveit-pkgs.git
+```
+
+*Hint*: Alternatively to cloning the repositry directly into the catkin source folder, you
+may also clone the repository elsewhere and then create a softlink to the main folders
+in your catkin source directory:    
+``ln -s <path to moveit-pkgs>`` 
+ 
+To compile, you can now use catkin\_make as usual:
+
+```
+cd ..
+catkin_make
+```
+
+
+   
+[eigen_conversions]: http://wiki.ros.org/eigen_conversions
+[moveit_core]: http://wiki.ros.org/moveit_core
+[roslint]: http://wiki.ros.org/roslint
+[moveit-pkgs]: https://github.com/JenniferBuehler/moveit-pkgs
+[shape_tools]: http://wiki.ros.org/shape_tools
+[general-message-pkgs]: https://github.com/JenniferBuehler/general-message-pkgs
+[general-message-pkgs-install]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/README.md 
+[object_msgs]: https://github.com/JenniferBuehler/general-message-pkgs/tree/master/object_msgs
