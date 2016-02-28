@@ -7,6 +7,7 @@ The tutorial will also require you to have the packages of repository [gazebo-pk
 described on [this gazebo-pkgs wiki page][gazebo_object_info_wiki]. 
 * The object recognition is the "fake object recognition" also described on [the same gazebo-pkgs wiki page][gazebo_object_info_wiki]. 
 
+Please also refer to [this wiki page][object_info_wiki] for a description of the object information pipeline.
 
 **Step 1. Load required parameters for object information service and fake object recognition**
 
@@ -148,3 +149,4 @@ The rule will only apply to the MoveIt *collision objects* (bright green in RViz
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
 [gazebo-pkgs]: https://github.com/JenniferBuehler/gazebo-pkgs
 [gazebo_world_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins
+[object_info_wiki]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/Object-information-pipeline

@@ -1,5 +1,5 @@
 This package provides a MoveIt! plugin to execute joint trajectories.
-See also [this jaco-arm-pkgs wiki page](https://github.com/JenniferBuehler/jaco-arm-pkgs/wiki/Setup-Jaco-with-MoveIt)
+See also [this jaco-arm-pkgs wiki page (Step 6)](https://github.com/JenniferBuehler/jaco-arm-pkgs/wiki/Setup-Jaco-with-MoveIt)
 for an example on how to integrate it with the Jaco arm.
 
 This is essentially a variation of [moveit_plugins/moveit_simple_controller_manager](http://wiki.ros.org/moveit_simple_controller_manager),
@@ -44,6 +44,6 @@ Note that
   at the moment, but it should be declared because otherwise the parameters can't be
   read uniformly with the code of MoveItSimpleControllerManager.
 
-# Under development
+### Under development
 
-The package is in beta.
+The package is in beta and will receive more testing in the near future.
