@@ -18,6 +18,5 @@
 [moveit_controller_multidof_wiki]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/moveit_controller_multidof 
 [object_moveit]: https://github.com/JenniferBuehler/moveit-pkgs/tree/master/object_moveit
 [object_moveit_wiki]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/object_moveit
-
 [object_info_pipeline]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/Object-information-pipeline
 [object_info_pipeline_tutorial]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/Object-information-pipeline-tutorial

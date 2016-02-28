@@ -1,7 +1,6 @@
-The recognition of objects is handled by several nodes.
+The recognition of objects may be handled by several nodes.
 There is a dataflow of object information between those nodes, which is explained
 in the following.
-Particular notion is given to ROS parameters required to connect the data flow.
 
 [[https://github.com/JenniferBuehler/moveit-pkgs/wiki/images/ObjectPipeline.png|ObjectPipeline]]
 
@@ -9,7 +8,7 @@ Particular notion is given to ROS parameters required to connect the data flow.
 
 The "Object information service" can be any node providing a service to request
 the most recently known information of objects. This can be a database, or 
-ia Gazebo plugin as the one provided in the package [gazebo_state_plugins][gazebo_state_plugins]
+a Gazebo plugin as the one provided in the package [gazebo_state_plugins][gazebo_state_plugins]
 (also described on [this wiki page of gazebo-pkgs][gazebo_object_info_wiki]).
 
 This node provides a service of type *object_msgs/ObjectInfo.srv*
@@ -18,15 +17,15 @@ be used to retrieve object information.
 
 **Node 2. MoveIt! collision object generator**
 
-The "MoveIt! collision object generator" in package [object_moveit][object_moveit]
+The "MoveIt! collision object generator" in package [object_moveit][object_moveit_wiki]
 subscribes to messages of type [object_msgs/Object][Object.msg] 
 (to be found in repository [general-message-pkgs][general-message-pkgs]),
 converts them to the right message type accepted by MoveIt!, and then forwards
 that information to MoveIt! every time such a [object_msgs/Object][Object.msg] message arrives.
 
 The collision object generator is a node which constantly runs in the background and
-should have been launched with
-*object_moveit/launch/collision_object_generator.launch*.
+is launched with
+[object_moveit/launch/collision_object_generator.launch][collision_object_generator.launch].
 
 The parameters of this ROS node can be set in:
 
@@ -69,6 +68,8 @@ or only at random times when the object is recongized.
 picked up by the robot), it is better to have messages repeatedly being
 sent, so that MoveIt! can consider it in future motion plans.
 
+An example of an object recognition implementing this interface can be found
+in the [gazebo-pkgs "Gazebo fake object recogniser"][gazebo_object_info_wiki].
 
 **Why so many nodes?**
 
@@ -111,6 +112,10 @@ as "recognized", and *only* for the duration as they have been set to be "recogn
 This more closely mimmicks the behaviour of a real object recognition system.
 
 
+**Tutorial**
+
+Please also refer to [this tutorial][object_info_tutorial] for an example how to test the object
+information pipeline with the example jaco hand in [jaco-arm-pkgs][jaco-arm-pkgs].
 
 
 [gazebo_state_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_state_plugins 
@@ -127,3 +132,7 @@ This more closely mimmicks the behaviour of a real object recognition system.
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
 [gazebo-pkgs]: https://github.com/JenniferBuehler/gazebo-pkgs
 [gazebo_world_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins
+[object_moveit_wiki]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/object_moveit
+[collision_object_generator.launch]: https://github.com/JenniferBuehler/moveit-pkgs/blob/master/object_moveit/launch/collision_object_generator.launch
+[gazebo_test_tools]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_test_tools
+[object_info_tutorial]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/Object-information-pipeline-tutorial
