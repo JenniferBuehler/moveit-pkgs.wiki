@@ -17,7 +17,7 @@ be used to retrieve object information.
 
 **Node 2. MoveIt! collision object generator**
 
-The "MoveIt! collision object generator" in package [object_moveit][object_moveit_wiki]
+The "MoveIt! collision object generator" in package [moveit_object_handling][moveit_object_handling_wiki]
 subscribes to messages of type [object_msgs/Object][Object.msg] 
 (to be found in repository [general-message-pkgs][general-message-pkgs]),
 converts them to the right message type accepted by MoveIt!, and then forwards
@@ -25,11 +25,11 @@ that information to MoveIt! every time such a [object_msgs/Object][Object.msg] m
 
 The collision object generator is a node which constantly runs in the background and
 is launched with
-[object_moveit/launch/collision_object_generator.launch][collision_object_generator.launch].
+[moveit_object_handling/launch/collision_object_generator.launch][collision_object_generator.launch].
 
 The parameters of this ROS node can be set in:
 
-``rosed object_moveit CollisionObjectsGenerator.yaml``
+``rosed moveit_object_handling CollisionObjectsGenerator.yaml``
 
 * Make sure that *moveit_get_planning_scene_topic* and *collision_object_topic* are
     set to the right topic names of MoveIt!, but the defaults should normally work.
@@ -121,7 +121,7 @@ information pipeline with the example jaco hand in [jaco-arm-pkgs][jaco-arm-pkgs
 
 
 [gazebo_state_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_state_plugins 
-[object_moveit]: https://github.com/JenniferBuehler/moveit-pkgs/tree/master/object_moveit
+[moveit_object_handling]: https://github.com/JenniferBuehler/moveit-pkgs/tree/master/moveit_object_handling
 [Object.msg]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/object_msgs/msg/Object.msg
 [ObjectInfo.srv]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/object_msgs/srv/ObjectInvo.srv
 [RecognizedObject.msg]: http://docs.ros.org/jade/api/object_recognition_msgs/html/msg/RecognizedObject.html
@@ -134,7 +134,7 @@ information pipeline with the example jaco hand in [jaco-arm-pkgs][jaco-arm-pkgs
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
 [gazebo-pkgs]: https://github.com/JenniferBuehler/gazebo-pkgs
 [gazebo_world_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins
-[object_moveit_wiki]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/object_moveit
-[collision_object_generator.launch]: https://github.com/JenniferBuehler/moveit-pkgs/blob/master/object_moveit/launch/collision_object_generator.launch
+[moveit_object_handling_wiki]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/moveit_object_handling
+[collision_object_generator.launch]: https://github.com/JenniferBuehler/moveit-pkgs/blob/master/moveit_object_handling/launch/collision_object_generator.launch
 [gazebo_test_tools]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_test_tools
 [object_info_tutorial]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/Object-information-pipeline-tutorial
