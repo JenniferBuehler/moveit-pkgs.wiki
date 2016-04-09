@@ -44,6 +44,11 @@ Note that
   at the moment, but it should be declared because otherwise the parameters can't be
   read uniformly with the code of MoveItSimpleControllerManager.
 
+If you are using the jaco example, you can adjust the parameters in the following .yaml file:
+
+``rosed jaco_moveit moveit_multidof_controllers.yaml``
+
+
 ### Under development
 
 The package is in beta and will receive more testing in the near future.
