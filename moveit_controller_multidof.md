@@ -31,6 +31,9 @@ controller_list:
      - ...
 ```
 
+You can also find this template in the config folder:
+
+``rosed moveit_controller_multidof moveit_multidof_controllers_template.yaml``
 
 Note that
 
