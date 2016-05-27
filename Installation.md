@@ -15,6 +15,7 @@ Install the dependencies:
 ```
 sudo apt-get install \
     ros-<distro>-moveit-core \
+    ros-<distro>-shape-tools \
     ros-<distro>-eigen-conversions \
     ros-<distro>-roslint
 ```
