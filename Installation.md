@@ -3,6 +3,7 @@
 
 * [shape_tools][shape_tools]
 * [moveit_core][moveit_core]
+* [moveit_ros_planning_interface][moveit_ros_planning_interface]
 * [eigen_conversions][eigen_conversions]
 * [roslint][roslint] (only while the packages are still in beta)
 * [object_msgs][object_msgs] from repository [general-message-pkgs][general-message-pkgs]
@@ -15,6 +16,7 @@ Install the dependencies:
 ```
 sudo apt-get install \
     ros-<distro>-moveit-core \
+    ros-<distro>-moveit-ros-planning-interface \
     ros-<distro>-shape-tools \
     ros-<distro>-eigen-conversions \
     ros-<distro>-roslint
@@ -46,6 +48,7 @@ catkin_make
    
 [eigen_conversions]: http://wiki.ros.org/eigen_conversions
 [moveit_core]: http://wiki.ros.org/moveit_core
+[moveit_ros_planning_interface]: http://wiki.ros.org/moveit_ros_planning_interface
 [roslint]: http://wiki.ros.org/roslint
 [moveit-pkgs]: https://github.com/JenniferBuehler/moveit-pkgs
 [shape_tools]: http://wiki.ros.org/shape_tools
