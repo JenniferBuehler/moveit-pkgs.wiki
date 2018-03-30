@@ -1,7 +1,7 @@
 
 ### Dependencies
 
-* [shape_tools][shape_tools]
+* [shape_tools][shape_tools] (on Kinetic use ``kinetic`` branch and instead you need [geometric_shapes][geometric_shapes])
 * [moveit_core][moveit_core]
 * [moveit_ros_planning_interface][moveit_ros_planning_interface]
 * [eigen_conversions][eigen_conversions]
@@ -18,6 +18,7 @@ sudo apt-get install \
     ros-<distro>-moveit-core \
     ros-<distro>-moveit-ros-planning-interface \
     ros-<distro>-shape-tools \
+    ros-<distro>-geometric-shapes \
     ros-<distro>-eigen-conversions \
     ros-<distro>-roslint
 ```
@@ -52,6 +53,7 @@ catkin_make
 [roslint]: http://wiki.ros.org/roslint
 [moveit-pkgs]: https://github.com/JenniferBuehler/moveit-pkgs
 [shape_tools]: http://wiki.ros.org/shape_tools
+[geometric_shapes]: http://wiki.ros.org/geometric_shapes 
 [general-message-pkgs]: https://github.com/JenniferBuehler/general-message-pkgs
 [general-message-pkgs-install]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/README.md 
 [object_msgs]: https://github.com/JenniferBuehler/general-message-pkgs/tree/master/object_msgs
