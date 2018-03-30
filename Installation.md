@@ -1,7 +1,7 @@
 
 ### Dependencies
 
-* [shape_tools][shape_tools] (on Kinetic use ``kinetic`` branch and instead you need [geometric_shapes][geometric_shapes])
+* [geometric_shapes][geometric_shapes](on Indigo use ``indigo`` branch and instead you need [shape_tools][shape_tools])
 * [moveit_core][moveit_core]
 * [moveit_ros_planning_interface][moveit_ros_planning_interface]
 * [eigen_conversions][eigen_conversions]
