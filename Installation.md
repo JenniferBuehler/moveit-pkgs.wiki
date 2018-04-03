@@ -1,7 +1,8 @@
+Note: on Indigo, you need use ``indigo`` branch!
 
 ### Dependencies
-
-* [geometric_shapes][geometric_shapes] (on Indigo use ``indigo`` branch and instead you need [shape_tools][shape_tools] and ``sudo apt-get install ros-indigo-shape-tools``)
+ 
+* [geometric_shapes][geometric_shapes] (on Indigo, you need [shape_tools][shape_tools] instead: ``sudo apt-get install ros-indigo-shape-tools``)
 * [moveit_core][moveit_core]
 * [moveit_ros_planning_interface][moveit_ros_planning_interface]
 * [eigen_conversions][eigen_conversions]
