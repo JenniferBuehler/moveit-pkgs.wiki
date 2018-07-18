@@ -4,8 +4,9 @@ Note: on Indigo or Jade, you need use ``indigo`` branch!
  
 * [geometric_shapes][geometric_shapes] (on Indigo or Jade, you need [shape_tools][shape_tools] instead: ``sudo apt-get install ros-indigo-shape-tools``)
 * [moveit_core][moveit_core]
-* [moveit_ros_visualization][moveit_ros_visualization]
 * [moveit_ros_planning_interface][moveit_ros_planning_interface]
+* [moveit_planners_ompl][moveit_planners_ompl]
+* [moveit_ros_visualization][moveit_ros_visualization]
 * [eigen_conversions][eigen_conversions]
 * [roslint][roslint] (only while the packages are still in beta)
 * [object_msgs][object_msgs] from repository [general-message-pkgs][general-message-pkgs]
@@ -19,6 +20,7 @@ Install the dependencies:
 sudo apt-get install \
     ros-<distro>-moveit-core \
     ros-<distro>-moveit-ros-planning-interface \
+    ros-<distro>-moveit-planners-ompl \
     ros-<distro>-moveit-ros-visualization \
     ros-<distro>-geometric-shapes \
     ros-<distro>-eigen-conversions \
@@ -60,3 +62,4 @@ catkin_make
 [general-message-pkgs-install]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/README.md 
 [object_msgs]: https://github.com/JenniferBuehler/general-message-pkgs/tree/master/object_msgs
 [moveit_ros_visualization]: http://wiki.ros.org/moveit_ros_visualization
+[moveit_planners_ompl]: http://wiki.ros.org/moveit_planners_ompl
