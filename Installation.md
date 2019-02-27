@@ -1,4 +1,4 @@
-Note: on Indigo or Jade, you need use ``indigo`` branch!
+**Important Note: on the older Indigo or Jade versions, you need use ``indigo`` branch!**
 
 ### Dependencies
  
