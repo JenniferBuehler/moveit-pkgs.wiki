@@ -1,6 +1,6 @@
 This package provides a MoveIt! plugin to execute robot trajectories. It adds the option to move the robot itself in the world (with its positional 'virtual joint'), in addition to execute regular joint trajectories (e.g. with its arm).
 
-See also [this jaco-arm-pkgs wiki page (Step 6)](https://github.com/JenniferBuehler/jaco-arm-pkgs/wiki/Setup-Jaco-with-MoveIt)
+See also [this jaco-arm-pkgs wiki page (Step 6)](https://github.com/JenniferBuehler/jaco-arm-pkgs/wiki/Setup-Jaco-with-MoveIt#step-6-optional)
 for an example on how to integrate it with the Jaco arm.
 
 This is essentially a variation of [moveit_plugins/moveit_simple_controller_manager](http://wiki.ros.org/moveit_simple_controller_manager),
