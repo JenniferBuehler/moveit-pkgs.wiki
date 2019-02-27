@@ -1,4 +1,5 @@
-This package provides a MoveIt! plugin to execute joint trajectories.
+This package provides a MoveIt! plugin to execute robot trajectories. It adds the option to move the robot itself in the world (with its positional 'virtual joint'), in addition to execute regular joint trajectories (e.g. with its arm).
+
 See also [this jaco-arm-pkgs wiki page (Step 6)](https://github.com/JenniferBuehler/jaco-arm-pkgs/wiki/Setup-Jaco-with-MoveIt)
 for an example on how to integrate it with the Jaco arm.
 
