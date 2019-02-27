@@ -14,7 +14,7 @@
 
 **Installation**
 
-Install the dependencies:
+Install the dependencies (most of the MoveIt packages come with the `ros-<distro>-moveit` package, but in case you would like a light install, this lists the MoveIt packages you really need):
 
 ```
 sudo apt-get install \
@@ -26,6 +26,12 @@ sudo apt-get install \
     ros-<distro>-eigen-conversions \
     ros-<distro>-roslint
 ```
+Also, if you would like to use the MoveIt simple controller manager:
+
+```
+sudo apt-get install ros-<distro>-simple-controller-manager
+```
+
 
 Follow instructions on [general-message-pkgs][general-message-pkgs-install] to install
 the message package dependencies.
