@@ -3,8 +3,8 @@ See also [this jaco-arm-pkgs wiki page (Step 6)](https://github.com/JenniferBueh
 for an example on how to integrate it with the Jaco arm.
 
 This is essentially a variation of [moveit_plugins/moveit_simple_controller_manager](http://wiki.ros.org/moveit_simple_controller_manager),
-only that this implementation supports only *one* type of controller: The "FollowRobotTrajectory" type.
-Instead, it supports navigation of Multi-DOF trajectories in which (1) a **virtual joint** is
+only that this implementation here supports only *one* type of controller: The "FollowRobotTrajectory" type.
+Instead, it also supports navigation of Multi-DOF trajectories in which (1) a **virtual joint** is
 given and the trajectory given for it is the path for the robot to navigate (2) a regular
 joint trajectory for the arm is given.
 
