@@ -1,5 +1,3 @@
-**Important Note: on the older Indigo or Jade versions, you need use ``indigo`` branch!**
-
 ### Dependencies
  
 * [geometric_shapes][geometric_shapes] (on Indigo or Jade, you need [shape_tools][shape_tools] instead: ``sudo apt-get install ros-indigo-shape-tools``)
