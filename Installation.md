@@ -27,7 +27,7 @@ sudo apt-get install \
 Also, if you would like to use the MoveIt simple controller manager:
 
 ```
-sudo apt-get install ros-<distro>-simple-controller-manager
+sudo apt-get install ros-<distro>-moveit-simple-controller-manager
 ```
 
 
